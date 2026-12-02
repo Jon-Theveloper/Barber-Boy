@@ -1,0 +1,23 @@
+{
+  "name": "barber-boy",
+  "version": "1.0.0",
+  "description": "Barber Boy - Professional Barber Services",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jon-Theveloper/Barber-Boy.git"
+  },
+  "keywords": ["barber", "services"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jon-Theveloper/Barber-Boy/issues"
+  },
+  "homepage": "https://github.com/Jon-Theveloper/Barber-Boy#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
