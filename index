@@ -136,4 +136,7 @@ function leg(){const h=location.hash.slice(1),p=h=="privacy",t=h=="terms";$("pv"
 function cl(){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){location.hash=""}leg()}
 $("lg2x").onclick=cl;$("lg2").onclick=e=>{if(e.target.id=="lg2")cl()};addEventListener("keydown",e=>{if(e.key=="Escape"&&$("lg2").classList.contains("on"))cl()});addEventListener("hashchange",leg);leg();
 $("yr").textContent=new Date().getFullYear();render();link();
-</script></body></html>
+</script><script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script></body></html>
